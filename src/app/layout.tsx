@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { Cormorant_Garamond, Jost } from 'next/font/google'
 import './globals.css'
+import { CartProvider } from '@/context/CartContext'
+import { Navbar } from '@/components/layout/Navbar'
 
 const cormorant = Cormorant_Garamond({
   subsets: ['latin'],
@@ -30,7 +32,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${cormorant.variable} ${jost.variable}`}>
       <body className="antialiased">
-        {children}
+        <CartProvider>
+          <Navbar />
+          {children}
+        </CartProvider>
       </body>
     </html>
   )
