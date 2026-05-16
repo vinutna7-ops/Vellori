@@ -9,9 +9,9 @@
     "shortDescription": "Effortless drape. Sun-warmed linen.",
     "description": "Cut from the finest Italian linen, the Amalfi flows with every step. A relaxed midi silhouette with adjustable ties — made for long lunches and longer evenings.",
     "images": [
-      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
-      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80",
-      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=800&q=80"
+      "https://images.unsplash.com/photo-1747396206869-75ea57b325ce?w=800&q=80",
+      "https://images.unsplash.com/photo-1764298493197-a1c1cce57800?w=800&q=80",
+      "https://images.unsplash.com/photo-1776633734216-26b0dbcf61d1?w=800&q=80"
     ],
     "colors": [
       { "name": "Ivory", "hex": "#F5F0E8" },
@@ -39,8 +39,8 @@
     "shortDescription": "Liquid silk. Effortless evening.",
     "description": "The Positano is weightless — a whisper of silk cut on the bias for movement that catches every light. Dress it up or let it be.",
     "images": [
-      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
-      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=800&q=80"
+      "https://images.unsplash.com/photo-1777894851675-c787ecde9acb?w=800&q=80",
+      "https://images.unsplash.com/photo-1750064159040-c37883f82014?w=800&q=80"
     ],
     "colors": [
       { "name": "Champagne", "hex": "#E8D9B8" },
@@ -67,8 +67,8 @@
     "shortDescription": "The set that travels everywhere.",
     "description": "Wide-leg trousers and a relaxed crop top in stonewashed linen. Wear together or apart — the Capri set is the easiest decision you'll make all summer.",
     "images": [
-      "https://images.unsplash.com/photo-1583846783214-7229a91b20ed?w=800&q=80",
-      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=800&q=80"
+      "https://images.unsplash.com/photo-1774005906344-57048d3f5856?w=800&q=80",
+      "https://images.unsplash.com/photo-1767440527251-537eb325b986?w=800&q=80"
     ],
     "colors": [
       { "name": "Natural", "hex": "#E0D4BC" },
@@ -95,7 +95,7 @@
     "shortDescription": "Wrap, tie, go.",
     "description": "A classic wrap silhouette in our signature washed linen. The Sorrentino is the piece you reach for when everything else feels like too much effort.",
     "images": [
-      "https://images.unsplash.com/photo-1594938298603-c8148c4b4357?w=800&q=80"
+      "https://images.unsplash.com/photo-1778483307797-c873d13164c5?w=800&q=80"
     ],
     "colors": [
       { "name": "Terra", "hex": "#C47858" },
@@ -119,7 +119,7 @@
     "shortDescription": "Sun-ready, all day.",
     "description": "A minimal halter in washed linen with a self-tie back. The Ravello pairs with everything and travels in your smallest bag.",
     "images": [
-      "https://images.unsplash.com/photo-1554568218-0f1715e72254?w=800&q=80"
+      "https://images.unsplash.com/photo-1627482103584-c622d4433484?w=800&q=80"
     ],
     "colors": [
       { "name": "Sand", "hex": "#E8DCC8" },
@@ -144,8 +144,8 @@
     "shortDescription": "The only shirt you need all summer.",
     "description": "A relaxed-fit linen shirt with a camp collar and mother-of-pearl buttons. The Portofino looks as good open over swim shorts as it does tucked in for dinner.",
     "images": [
-      "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=800&q=80",
-      "https://images.unsplash.com/photo-1598032895397-b9472444bf93?w=800&q=80"
+      "https://images.unsplash.com/photo-1772583435283-b07bc9950497?w=800&q=80",
+      "https://images.unsplash.com/photo-1763293203909-47fc323a9ac9?w=800&q=80"
     ],
     "colors": [
       { "name": "White", "hex": "#F8F6F2" },
@@ -173,7 +173,7 @@
     "shortDescription": "Relaxed. Refined. Made for movement.",
     "description": "Wide-leg drawstring trousers in stonewashed linen. The Ischia is the trouser that bridges a morning swim and an evening aperitivo — no change required.",
     "images": [
-      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80"
+      "https://images.unsplash.com/photo-1778500409607-333a0914576e?w=800&q=80"
     ],
     "colors": [
       { "name": "Sand", "hex": "#E8DCC8" },
@@ -197,7 +197,7 @@
     "shortDescription": "The short that goes everywhere.",
     "description": "A tailored short in washed linen with a 7-inch inseam and side pockets. The Capri reads casual but wears refined.",
     "images": [
-      "https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=800&q=80"
+      "https://images.unsplash.com/photo-1626470805180-34d2cf301e4c?w=800&q=80"
     ],
     "colors": [
       { "name": "Warm White", "hex": "#F0EBE0" },
@@ -222,7 +222,7 @@
     "shortDescription": "Layer it. Live in it.",
     "description": "A slightly oversized linen overshirt with patch pockets and a relaxed collar. The Riviera is the piece that ties every outfit together — worn open over a tee or alone.",
     "images": [
-      "https://images.unsplash.com/photo-1602810319428-019690571b5b?w=800&q=80"
+      "https://images.unsplash.com/photo-1763293203882-ce3ba78b54d7?w=800&q=80"
     ],
     "colors": [
       { "name": "Natural", "hex": "#E8DCC8" },
