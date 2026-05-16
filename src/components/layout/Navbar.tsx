@@ -31,7 +31,7 @@ export function Navbar() {
             Men
           </Link>
           <Link
-            href="#"
+            href="#" // placeholder until /about page is built
             className="font-sans text-[0.6rem] tracking-widest uppercase text-warm hover:text-espresso transition-colors"
           >
             About
@@ -47,6 +47,7 @@ export function Navbar() {
 
         <button
           onClick={toggleDrawer}
+          aria-label={itemCount > 0 ? `Shopping bag, ${itemCount} item${itemCount !== 1 ? 's' : ''}` : 'Shopping bag'}
           className="font-sans text-[0.6rem] tracking-widest uppercase text-warm hover:text-espresso transition-colors"
         >
           Bag{itemCount > 0 ? ` (${itemCount})` : ''}
