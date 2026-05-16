@@ -1,0 +1,239 @@
+[
+  {
+    "id": "w001",
+    "handle": "amalfi-linen-dress",
+    "name": "Amalfi Linen Dress",
+    "price": 195,
+    "category": "women",
+    "material": "100% Italian Linen",
+    "shortDescription": "Effortless drape. Sun-warmed linen.",
+    "description": "Cut from the finest Italian linen, the Amalfi flows with every step. A relaxed midi silhouette with adjustable ties — made for long lunches and longer evenings.",
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Ivory", "hex": "#F5F0E8" },
+      { "name": "Sand", "hex": "#E8DCC8" },
+      { "name": "Espresso", "hex": "#3A3028" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "badge": "Bestseller",
+    "outfitPairingHandles": ["positano-silk-slip", "capri-linen-set"],
+    "fabric": [
+      { "label": "Composition", "value": "100% Italian Linen" },
+      { "label": "Origin", "value": "Woven in India, Designed in California" },
+      { "label": "Care", "value": "Hand wash cold, lay flat to dry" },
+      { "label": "Fit", "value": "Relaxed midi length, true to size" }
+    ],
+    "featured": true
+  },
+  {
+    "id": "w002",
+    "handle": "positano-silk-slip",
+    "name": "Positano Silk Slip",
+    "price": 220,
+    "category": "women",
+    "material": "95% Silk, 5% Elastane",
+    "shortDescription": "Liquid silk. Effortless evening.",
+    "description": "The Positano is weightless — a whisper of silk cut on the bias for movement that catches every light. Dress it up or let it be.",
+    "images": [
+      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
+      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Champagne", "hex": "#E8D9B8" },
+      { "name": "Dusk", "hex": "#C4A8A0" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "badge": "New",
+    "outfitPairingHandles": ["amalfi-linen-dress"],
+    "fabric": [
+      { "label": "Composition", "value": "95% Mulberry Silk, 5% Elastane" },
+      { "label": "Origin", "value": "Handfinished in Jaipur, India" },
+      { "label": "Care", "value": "Dry clean recommended" },
+      { "label": "Fit", "value": "Bias cut, size down for a closer fit" }
+    ],
+    "featured": true
+  },
+  {
+    "id": "w003",
+    "handle": "capri-linen-set",
+    "name": "Capri Linen Set",
+    "price": 175,
+    "category": "women",
+    "material": "100% Washed Linen",
+    "shortDescription": "The set that travels everywhere.",
+    "description": "Wide-leg trousers and a relaxed crop top in stonewashed linen. Wear together or apart — the Capri set is the easiest decision you'll make all summer.",
+    "images": [
+      "https://images.unsplash.com/photo-1583846783214-7229a91b20ed?w=800&q=80",
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Natural", "hex": "#E0D4BC" },
+      { "name": "Sage", "hex": "#8BA888" },
+      { "name": "Terra", "hex": "#C47858" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "badge": "Bestseller",
+    "fabric": [
+      { "label": "Composition", "value": "100% Stonewashed Linen" },
+      { "label": "Origin", "value": "Crafted in Lucknow, India" },
+      { "label": "Care", "value": "Machine wash cold, tumble dry low" },
+      { "label": "Fit", "value": "Wide-leg relaxed fit, true to size" }
+    ],
+    "featured": true
+  },
+  {
+    "id": "w004",
+    "handle": "sorrentino-wrap-skirt",
+    "name": "Sorrentino Wrap Skirt",
+    "price": 135,
+    "category": "women",
+    "material": "100% Linen",
+    "shortDescription": "Wrap, tie, go.",
+    "description": "A classic wrap silhouette in our signature washed linen. The Sorrentino is the piece you reach for when everything else feels like too much effort.",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4b4357?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Terra", "hex": "#C47858" },
+      { "name": "Ivory", "hex": "#F5F0E8" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "fabric": [
+      { "label": "Composition", "value": "100% Linen" },
+      { "label": "Origin", "value": "Woven in India" },
+      { "label": "Care", "value": "Machine wash cold" },
+      { "label": "Fit", "value": "Wrap style, one size ties to fit XS–L" }
+    ]
+  },
+  {
+    "id": "w005",
+    "handle": "ravello-halter-top",
+    "name": "Ravello Halter Top",
+    "price": 95,
+    "category": "women",
+    "material": "100% Linen",
+    "shortDescription": "Sun-ready, all day.",
+    "description": "A minimal halter in washed linen with a self-tie back. The Ravello pairs with everything and travels in your smallest bag.",
+    "images": [
+      "https://images.unsplash.com/photo-1554568218-0f1715e72254?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Sand", "hex": "#E8DCC8" },
+      { "name": "Olive", "hex": "#6B8B6B" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "badge": "New",
+    "fabric": [
+      { "label": "Composition", "value": "100% Linen" },
+      { "label": "Origin", "value": "Made in India" },
+      { "label": "Care", "value": "Hand wash cold" },
+      { "label": "Fit", "value": "Relaxed crop, size up for more coverage" }
+    ]
+  },
+  {
+    "id": "m001",
+    "handle": "portofino-linen-shirt",
+    "name": "Portofino Linen Shirt",
+    "price": 145,
+    "category": "men",
+    "material": "100% Italian Linen",
+    "shortDescription": "The only shirt you need all summer.",
+    "description": "A relaxed-fit linen shirt with a camp collar and mother-of-pearl buttons. The Portofino looks as good open over swim shorts as it does tucked in for dinner.",
+    "images": [
+      "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=800&q=80",
+      "https://images.unsplash.com/photo-1598032895397-b9472444bf93?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "White", "hex": "#F8F6F2" },
+      { "name": "Stone", "hex": "#C8C0B4" },
+      { "name": "Olive", "hex": "#6B8B6B" }
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "badge": "Bestseller",
+    "outfitPairingHandles": ["ischia-drawstring-trouser", "capri-short"],
+    "fabric": [
+      { "label": "Composition", "value": "100% Italian Linen" },
+      { "label": "Origin", "value": "Handcut in India" },
+      { "label": "Care", "value": "Machine wash cold, iron while damp" },
+      { "label": "Fit", "value": "Relaxed fit, true to size" }
+    ],
+    "featured": true
+  },
+  {
+    "id": "m002",
+    "handle": "ischia-drawstring-trouser",
+    "name": "Ischia Drawstring Trouser",
+    "price": 165,
+    "category": "men",
+    "material": "100% Washed Linen",
+    "shortDescription": "Relaxed. Refined. Made for movement.",
+    "description": "Wide-leg drawstring trousers in stonewashed linen. The Ischia is the trouser that bridges a morning swim and an evening aperitivo — no change required.",
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Sand", "hex": "#E8DCC8" },
+      { "name": "Charcoal", "hex": "#4A4642" }
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "fabric": [
+      { "label": "Composition", "value": "100% Stonewashed Linen" },
+      { "label": "Origin", "value": "Crafted in India" },
+      { "label": "Care", "value": "Machine wash cold" },
+      { "label": "Fit", "value": "Wide relaxed leg, elasticated drawstring waist" }
+    ]
+  },
+  {
+    "id": "m003",
+    "handle": "capri-short",
+    "name": "Capri Short",
+    "price": 115,
+    "category": "men",
+    "material": "100% Linen",
+    "shortDescription": "The short that goes everywhere.",
+    "description": "A tailored short in washed linen with a 7-inch inseam and side pockets. The Capri reads casual but wears refined.",
+    "images": [
+      "https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Warm White", "hex": "#F0EBE0" },
+      { "name": "Navy", "hex": "#2A3A4A" }
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "badge": "New",
+    "fabric": [
+      { "label": "Composition", "value": "100% Linen" },
+      { "label": "Origin", "value": "Made in India" },
+      { "label": "Care", "value": "Machine wash cold" },
+      { "label": "Fit", "value": "Tailored fit, 7-inch inseam" }
+    ]
+  },
+  {
+    "id": "m004",
+    "handle": "riviera-overshirt",
+    "name": "Riviera Overshirt",
+    "price": 185,
+    "category": "men",
+    "material": "100% Garment-Washed Linen",
+    "shortDescription": "Layer it. Live in it.",
+    "description": "A slightly oversized linen overshirt with patch pockets and a relaxed collar. The Riviera is the piece that ties every outfit together — worn open over a tee or alone.",
+    "images": [
+      "https://images.unsplash.com/photo-1602810319428-019690571b5b?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Natural", "hex": "#E8DCC8" },
+      { "name": "Espresso", "hex": "#3A3028" }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "fabric": [
+      { "label": "Composition", "value": "100% Garment-Washed Linen" },
+      { "label": "Origin", "value": "Made in India" },
+      { "label": "Care", "value": "Machine wash cold" },
+      { "label": "Fit", "value": "Oversized fit, size down for a relaxed fit" }
+    ]
+  }
+]
