@@ -4,6 +4,7 @@ import './globals.css'
 import { CartProvider } from '@/context/CartContext'
 import { Navbar } from '@/components/layout/Navbar'
 import { CartDrawer } from '@/components/layout/CartDrawer'
+import { Footer } from '@/components/layout/Footer'
 
 const cormorant = Cormorant_Garamond({
   subsets: ['latin'],
@@ -37,6 +38,7 @@ export default function RootLayout({
           <Navbar />
           <CartDrawer />
           {children}
+          <Footer />
         </CartProvider>
       </body>
     </html>
