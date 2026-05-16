@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Jost } from 'next/font/google'
 import './globals.css'
 import { CartProvider } from '@/context/CartContext'
 import { Navbar } from '@/components/layout/Navbar'
+import { CartDrawer } from '@/components/layout/CartDrawer'
 
 const cormorant = Cormorant_Garamond({
   subsets: ['latin'],
@@ -34,6 +35,7 @@ export default function RootLayout({
       <body className="antialiased">
         <CartProvider>
           <Navbar />
+          <CartDrawer />
           {children}
         </CartProvider>
       </body>
