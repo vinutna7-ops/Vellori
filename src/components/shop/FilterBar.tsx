@@ -29,8 +29,15 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
         setOpenDropdown(null)
       }
     }
+    function handleKey(e: KeyboardEvent) {
+      if (e.key === 'Escape') setOpenDropdown(null)
+    }
     document.addEventListener('mousedown', handleClick)
-    return () => document.removeEventListener('mousedown', handleClick)
+    document.addEventListener('keydown', handleKey)
+    return () => {
+      document.removeEventListener('mousedown', handleClick)
+      document.removeEventListener('keydown', handleKey)
+    }
   }, [])
 
   function toggle(name: string) {
@@ -89,6 +96,8 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
           <div className="relative">
             <button
               onClick={() => toggle('size')}
+              aria-expanded={openDropdown === 'size'}
+              aria-haspopup="listbox"
               className={cn(
                 'font-sans text-[0.6rem] tracking-widest uppercase transition-colors',
                 filters.sizes.length > 0 ? 'text-espresso' : 'text-warm hover:text-espresso'
@@ -97,7 +106,7 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
               Size{filters.sizes.length > 0 ? ` (${filters.sizes.length})` : ''} ↓
             </button>
             {openDropdown === 'size' && (
-              <div className="absolute right-0 top-full mt-2 bg-ivory border border-sand p-4 flex flex-wrap gap-2 w-44 z-40 shadow-sm">
+              <div role="listbox" className="absolute right-0 top-full mt-2 bg-ivory border border-sand p-4 flex flex-wrap gap-2 w-44 z-40 shadow-sm">
                 {availableSizes.map((s) => (
                   <button
                     key={s}
@@ -120,6 +129,8 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
           <div className="relative">
             <button
               onClick={() => toggle('color')}
+              aria-expanded={openDropdown === 'color'}
+              aria-haspopup="listbox"
               className={cn(
                 'font-sans text-[0.6rem] tracking-widest uppercase transition-colors',
                 filters.colors.length > 0 ? 'text-espresso' : 'text-warm hover:text-espresso'
@@ -128,7 +139,7 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
               Color{filters.colors.length > 0 ? ` (${filters.colors.length})` : ''} ↓
             </button>
             {openDropdown === 'color' && (
-              <div className="absolute right-0 top-full mt-2 bg-ivory border border-sand p-4 flex flex-col gap-2 w-44 z-40 shadow-sm max-h-60 overflow-y-auto">
+              <div role="listbox" className="absolute right-0 top-full mt-2 bg-ivory border border-sand p-4 flex flex-col gap-2 w-44 z-40 shadow-sm max-h-60 overflow-y-auto">
                 {availableColors.map((c) => (
                   <button
                     key={c}
@@ -149,16 +160,19 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
           <div className="relative">
             <button
               onClick={() => toggle('price')}
+              aria-expanded={openDropdown === 'price'}
+              aria-haspopup="listbox"
               className="font-sans text-[0.6rem] tracking-widest uppercase text-warm hover:text-espresso transition-colors"
             >
               Price ↓
             </button>
             {openDropdown === 'price' && (
-              <div className="absolute right-0 top-full mt-2 bg-ivory border border-sand p-4 w-52 z-40 shadow-sm">
+              <div role="listbox" className="absolute right-0 top-full mt-2 bg-ivory border border-sand p-4 w-52 z-40 shadow-sm">
                 <div className="flex gap-4 items-end">
                   <div className="flex flex-col gap-1 flex-1">
-                    <label className="font-sans text-[0.55rem] tracking-wider uppercase text-warm">Min</label>
+                    <label htmlFor="price-min" className="font-sans text-[0.55rem] tracking-wider uppercase text-warm">Min</label>
                     <input
+                      id="price-min"
                       type="number"
                       value={filters.minPrice || ''}
                       onChange={(e) => onChange({ ...filters, minPrice: Number(e.target.value) || 0 })}
@@ -168,8 +182,9 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
                   </div>
                   <span className="text-warm text-sm pb-1">–</span>
                   <div className="flex flex-col gap-1 flex-1">
-                    <label className="font-sans text-[0.55rem] tracking-wider uppercase text-warm">Max</label>
+                    <label htmlFor="price-max" className="font-sans text-[0.55rem] tracking-wider uppercase text-warm">Max</label>
                     <input
+                      id="price-max"
                       type="number"
                       value={filters.maxPrice >= 9999 ? '' : filters.maxPrice}
                       onChange={(e) => onChange({ ...filters, maxPrice: Number(e.target.value) || 9999 })}
@@ -186,12 +201,14 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
           <div className="relative">
             <button
               onClick={() => toggle('sort')}
+              aria-expanded={openDropdown === 'sort'}
+              aria-haspopup="listbox"
               className="font-sans text-[0.6rem] tracking-widest uppercase text-warm hover:text-espresso transition-colors"
             >
               {sortLabels[filters.sort]} ↓
             </button>
             {openDropdown === 'sort' && (
-              <div className="absolute right-0 top-full mt-2 bg-ivory border border-sand py-2 w-48 z-40 shadow-sm">
+              <div role="listbox" className="absolute right-0 top-full mt-2 bg-ivory border border-sand py-2 w-48 z-40 shadow-sm">
                 {(Object.entries(sortLabels) as [FilterState['sort'], string][]).map(([value, label]) => (
                   <button
                     key={value}
