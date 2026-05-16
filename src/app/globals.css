@@ -1,13 +1,6 @@
 @import "tailwindcss";
 
-:root {
-  --background: #F5F0E8;
-  --foreground: #3A3028;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
   --color-ivory: #F5F0E8;
   --color-sand: #E8DCC8;
   --color-gold: #C8B89A;
@@ -15,13 +8,21 @@
   --color-espresso: #3A3028;
   --color-olive: #6B8B6B;
   --color-ocean: #4A6A8A;
-  --font-serif: var(--font-cormorant), Georgia, serif;
+
   --font-sans: var(--font-jost), system-ui, sans-serif;
-  --tracking-widest: 0.35em;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+
   --tracking-wider: 0.2em;
+  --tracking-widest: 0.35em;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background-color: #F5F0E8;
+  color: #3A3028;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
