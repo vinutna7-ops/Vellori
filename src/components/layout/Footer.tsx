@@ -5,7 +5,7 @@ export function Footer() {
     <footer className="border-t border-sand px-8 py-6">
       <div className="flex items-center justify-between">
         <span className="font-sans text-[0.6rem] tracking-widest uppercase text-warm">
-          © 2025 Vellori
+          © {new Date().getFullYear()} Vellori
         </span>
         <span className="font-serif text-lg font-light tracking-[0.35em] text-espresso">
           VELLORI

@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 
 export function Hero() {
   return (
-    <section className="min-h-[88vh] flex items-center justify-center text-center px-8 pt-16">
+    <section aria-labelledby="hero-heading" className="min-h-[88vh] flex items-center justify-center text-center px-8 pt-16">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -15,7 +15,7 @@ export function Hero() {
         <p className="font-sans text-[0.55rem] tracking-[0.35em] uppercase text-warm">
           Made in India · Designed for Coastal America
         </p>
-        <h1 className="font-serif text-7xl font-light tracking-[0.35em] text-espresso">
+        <h1 id="hero-heading" className="font-serif text-7xl font-light tracking-[0.35em] text-espresso">
           VELLORI
         </h1>
         <p className="font-serif italic font-light text-lg text-warm">

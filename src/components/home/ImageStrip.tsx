@@ -6,7 +6,8 @@ import type { Product } from '@/lib/types'
 
 export function ImageStrip({ products }: { products: Product[] }) {
   return (
-    <motion.div
+    <motion.section
+      aria-hidden="true"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
       viewport={{ once: true }}
@@ -17,13 +18,14 @@ export function ImageStrip({ products }: { products: Product[] }) {
         <div key={product.id} className="relative aspect-[4/3]">
           <Image
             src={product.images[0]}
-            alt={product.name}
+            alt=""
+            aria-hidden="true"
             fill
             className="object-cover"
             sizes="25vw"
           />
         </div>
       ))}
-    </motion.div>
+    </motion.section>
   )
 }
