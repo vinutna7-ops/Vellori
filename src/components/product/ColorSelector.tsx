@@ -19,6 +19,7 @@ export function ColorSelector({ colors, selected, onChange }: ColorSelectorProps
             key={color.name}
             onClick={() => onChange(color)}
             aria-label={color.name}
+            aria-pressed={selected.name === color.name}
             style={{ backgroundColor: color.hex }}
             className={cn(
               'w-5 h-5 rounded-full transition-all duration-200',

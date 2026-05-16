@@ -30,6 +30,7 @@ export default async function ProductPage({
   const { handle } = await params
   const product = await getProductByHandle(handle)
   if (!product) notFound()
+  if (!product.colors.length || !product.sizes.length) notFound()
 
   const pairings = product.outfitPairingHandles
     ? await getProductsByHandles(product.outfitPairingHandles)
