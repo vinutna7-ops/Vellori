@@ -8,8 +8,7 @@ import { Button } from '@/components/ui/Button'
 import { formatPrice } from '@/lib/utils'
 
 export function CartDrawer() {
-  const { items, isOpen, total, closeDrawer, removeItem, updateQuantity } = useCart()
-  const itemCount = items.reduce((s, i) => s + i.quantity, 0)
+  const { items, isOpen, total, itemCount, closeDrawer, removeItem, updateQuantity } = useCart()
 
   return (
     <AnimatePresence>
@@ -21,9 +20,13 @@ export function CartDrawer() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
             onClick={closeDrawer}
+            aria-hidden="true"
             className="fixed inset-0 bg-espresso/20 z-40"
           />
           <motion.div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Shopping cart"
             initial={{ x: '100%' }}
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
@@ -36,6 +39,7 @@ export function CartDrawer() {
               </span>
               <button
                 onClick={closeDrawer}
+                aria-label="Close cart"
                 className="text-warm hover:text-espresso transition-colors text-xl leading-none"
               >
                 ×
