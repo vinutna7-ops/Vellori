@@ -14,6 +14,7 @@ type CartAction =
   | { type: 'UPDATE_QUANTITY'; productId: string; size: string; quantity: number }
   | { type: 'TOGGLE_DRAWER' }
   | { type: 'CLOSE_DRAWER' }
+  | { type: 'CLEAR_CART' }
 
 interface CartContextValue extends CartState {
   dispatch: React.Dispatch<CartAction>
@@ -60,6 +61,8 @@ function cartReducer(state: CartState, action: CartAction): CartState {
       return { ...state, isOpen: !state.isOpen }
     case 'CLOSE_DRAWER':
       return { ...state, isOpen: false }
+    case 'CLEAR_CART':
+      return { ...state, items: [], isOpen: false }
     default:
       return state
   }

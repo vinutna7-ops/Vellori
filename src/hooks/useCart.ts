@@ -19,6 +19,7 @@ export function useCart() {
 
   function toggleDrawer() { dispatch({ type: 'TOGGLE_DRAWER' }) }
   function closeDrawer() { dispatch({ type: 'CLOSE_DRAWER' }) }
+  function clearCart() { dispatch({ type: 'CLEAR_CART' }) }
 
-  return { items, isOpen, total, itemCount, addItem, removeItem, updateQuantity, toggleDrawer, closeDrawer }
+  return { items, isOpen, total, itemCount, addItem, removeItem, updateQuantity, toggleDrawer, closeDrawer, clearCart }
 }

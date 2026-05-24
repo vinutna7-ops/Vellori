@@ -31,6 +31,12 @@ export function Navbar() {
             Men
           </Link>
           <Link
+            href="/shop?category=kids"
+            className="font-sans text-[0.6rem] tracking-widest uppercase text-warm hover:text-espresso transition-colors"
+          >
+            Kids
+          </Link>
+          <Link
             href="#" // placeholder until /about page is built
             className="font-sans text-[0.6rem] tracking-widest uppercase text-warm hover:text-espresso transition-colors"
           >

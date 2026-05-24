@@ -115,7 +115,7 @@ src/
 - Grid/list toggle
 - Product count label ("24 pieces")
 - Lifestyle slide-up product cards throughout
-- Infinite scroll or "Load More" button
+- "Load More" button (better for SEO and user control — no infinite scroll)
 
 **Product Card — Lifestyle Slide-Up:**
 - 3:4 aspect ratio image

@@ -23,7 +23,7 @@ const jost = Jost({
 
 export const metadata: Metadata = {
   title: { default: 'Vellori — Coastal Luxury Resort Wear', template: '%s | Vellori' },
-  description: 'Made in India, Designed for Coastal America. Elevated linen and silk resort wear for women and men.',
+  description: 'Crafted from the world\'s finest linens. Elevated linen and silk resort wear for women, men, and kids.',
 }
 
 export default function RootLayout({

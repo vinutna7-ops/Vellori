@@ -12,7 +12,7 @@ export function ProductCard({ product }: { product: Product }) {
     Bestseller: 'olive',
     New: 'warm',
   }
-  const categoryLabel: Record<Product['category'], string> = { women: 'Women', men: 'Men' }
+  const categoryLabel: Record<Product['category'], string> = { women: 'Women', men: 'Men', kids: 'Kids' }
 
   return (
     <Link href={`/shop/${product.handle}`} className="group block">

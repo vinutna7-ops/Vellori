@@ -119,7 +119,9 @@ export function CartDrawer() {
                   <span className="font-sans text-[0.6rem] tracking-widest uppercase text-warm">Total</span>
                   <span className="font-sans text-sm text-espresso">{formatPrice(total)}</span>
                 </div>
-                <Button size="lg" className="w-full">Checkout</Button>
+                <Link href="/checkout" onClick={closeDrawer} className="block">
+                  <Button size="lg" className="w-full">Checkout</Button>
+                </Link>
               </div>
             )}
           </motion.div>

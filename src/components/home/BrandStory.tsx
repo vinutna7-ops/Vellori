@@ -14,11 +14,11 @@ export function BrandStory() {
       >
         <p id="story-heading" className="font-sans text-[0.6rem] tracking-widest uppercase text-warm">Our Story</p>
         <p className="font-serif italic text-2xl font-light text-espresso">
-          &ldquo;Made in India. Worn on coastlines.&rdquo;
+          &ldquo;Crafted from the world&rsquo;s finest linens. Worn on coastlines.&rdquo;
         </p>
         <p className="font-sans text-sm text-warm leading-relaxed">
-          Every piece is handcrafted by skilled artisans in India and designed for the unhurried
-          pace of coastal life — where the right linen dress is the only decision that matters.
+          Every piece is crafted from exclusive European and Mediterranean linens — designed for the unhurried
+          pace of coastal life, where the right dress is the only decision that matters.
         </p>
       </motion.div>
     </section>

@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { useRouter } from 'next/navigation'
 import { useCart } from '@/hooks/useCart'
 import { Button } from '@/components/ui/Button'
 import { ColorSelector } from './ColorSelector'
@@ -11,11 +12,18 @@ import type { Product } from '@/lib/types'
 export function ProductInfo({ product }: { product: Product }) {
   const [selectedColor, setSelectedColor] = useState(product.colors[0])
   const [selectedSize, setSelectedSize] = useState(product.sizes[0])
-  const { addItem, toggleDrawer } = useCart()
+  const { addItem, toggleDrawer, closeDrawer } = useCart()
+  const router = useRouter()
 
   function handleAddToBag() {
     addItem(product, selectedSize, selectedColor)
     toggleDrawer()
+  }
+
+  function handleOrderNow() {
+    addItem(product, selectedSize, selectedColor)
+    closeDrawer()
+    router.push('/checkout')
   }
 
   return (
@@ -44,9 +52,14 @@ export function ProductInfo({ product }: { product: Product }) {
         onChange={setSelectedSize}
       />
 
-      <Button size="lg" className="w-full" onClick={handleAddToBag}>
-        Add to Bag
-      </Button>
+      <div className="flex flex-col gap-3">
+        <Button size="lg" className="w-full" onClick={handleOrderNow}>
+          Order Now
+        </Button>
+        <Button size="lg" variant="outline" className="w-full" onClick={handleAddToBag}>
+          Add to Bag
+        </Button>
+      </div>
 
       <p className="font-sans text-sm text-warm leading-relaxed">{product.description}</p>
     </div>

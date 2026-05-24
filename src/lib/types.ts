@@ -15,7 +15,7 @@ export interface Product {
   handle: string
   name: string
   price: number
-  category: 'women' | 'men'
+  category: 'women' | 'men' | 'kids'
   material: string
   shortDescription: string
   description: string
@@ -36,10 +36,30 @@ export interface CartItem {
 }
 
 export interface FilterState {
-  category: 'all' | 'women' | 'men'
+  category: 'all' | 'women' | 'men' | 'kids'
   sizes: string[]
   colors: string[]
   minPrice: number
   maxPrice: number
   sort: 'newest' | 'price-asc' | 'price-desc' | 'bestsellers'
+}
+
+export interface ShippingInfo {
+  firstName: string
+  lastName: string
+  email: string
+  phone: string
+  address: string
+  city: string
+  state: string
+  zip: string
+  country: string
+}
+
+export interface Order {
+  id: string
+  items: CartItem[]
+  total: number
+  shipping: ShippingInfo
+  createdAt: string
 }

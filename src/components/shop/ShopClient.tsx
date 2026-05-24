@@ -28,7 +28,7 @@ export function ShopClient({ products, initialCategory }: ShopClientProps) {
   const [filters, setFilters] = useState<FilterState>({
     ...DEFAULT_FILTERS,
     category:
-      initialCategory === 'women' || initialCategory === 'men' ? initialCategory : 'all',
+      initialCategory === 'women' || initialCategory === 'men' || initialCategory === 'kids' ? initialCategory : 'all',
   })
 
   const availableSizes = getUnique(products.flatMap((p) => p.sizes))

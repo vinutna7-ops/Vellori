@@ -71,6 +71,7 @@ export function FilterBar({ filters, onChange, count, availableSizes, availableC
     { value: 'all' as const, label: 'All' },
     { value: 'women' as const, label: 'Women' },
     { value: 'men' as const, label: 'Men' },
+    { value: 'kids' as const, label: 'Kids' },
   ]
 
   return (

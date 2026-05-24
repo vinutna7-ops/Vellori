@@ -13,7 +13,7 @@ export function Hero() {
         className="flex flex-col items-center gap-6"
       >
         <p className="font-sans text-[0.55rem] tracking-[0.35em] uppercase text-warm">
-          Made in India · Designed for Coastal America
+          Crafted from the World's Finest Linens · Designed for Coastal Living
         </p>
         <h1 id="hero-heading" className="font-serif text-7xl font-light tracking-[0.35em] text-espresso">
           VELLORI
